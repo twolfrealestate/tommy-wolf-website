@@ -936,6 +936,60 @@ const bodies: Record<string, string> = {
   <p>Market reports give you the big picture, but your home's value depends on the sales closest to you. Tommy Wolf tracks Daybreak sales every month and can pull a free breakdown of recent closings in your village, whether you're thinking about buying, selling, or just curious. No pressure, just real answers from a neighbor who knows Daybreak inside and out.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'utah-seller-disclosure-requirements-daybreak': `<p>Most disclosure problems in South Jordan don't start with some huge hidden defect. They start with a seller who decided the basement leak from a few years back "didn't count" because it got fixed. Then the buyer's inspector finds water staining behind the drywall, and a clean deal turns into a tense renegotiation. If you're getting ready to sell your home in Daybreak, the disclosure form is where that story gets written, one way or the other.</p>
+
+<p>Utah gets called a "buyer beware" state, and that label gives a lot of sellers a false sense of cover. Buyers are expected to do their homework, but if you know about a material problem with your home, you're expected to disclose it. Here's what that covers if you're selling in Daybreak or anywhere in South Jordan.</p>
+
+<h2>📋 How Seller Disclosure Works in Utah</h2>
+
+<p>Utah statute only spells out one seller disclosure by name: property you know is currently contaminated from the use, storage, or manufacture of methamphetamine (Utah Code 57-27-201). Lead-based paint disclosure for homes built before 1978 is required by federal law.</p>
+
+<p>Most other obligations come from two places. The state-approved Real Estate Purchase Contract (REPC) requires the seller to deliver a disclosure package by the Seller Disclosure Deadline written into the contract. Utah case law also holds sellers liable for hiding known material defects. In practice, almost every sale of Daybreak Utah real estate uses the Seller's Property Condition Disclosure form, and it asks direct questions about every major system in the home.</p>
+
+<p>The word that matters most is "known." You aren't expected to guess or pass along rumors. You're expected to be honest about what you actually know, and the buyer then uses their due diligence period to verify it.</p>
+
+<h2>🏡 Property Condition, Water, and Environmental Hazards</h2>
+
+<p>Start with the systems. Disclose any known issues with the roof, foundation, plumbing, electrical, or HVAC, along with past and present repairs. A furnace replaced in 2022 or a roof patched after a windstorm belongs on the form.</p>
+
+<p>Water history gets its own attention. That includes flooding, drainage problems, mold, and any water intrusion. Along the Wasatch Front, basement moisture often traces back to sprinkler overspray, grading that slopes toward the house, or window wells that fill during spring runoff. If you've dealt with any of that, write it down. If you're tackling repairs before you list, our post on <a href="/daybreak-newsletter/daybreak-pre-listing-fixes-under-500">pre-listing fixes under $500 in Daybreak</a> covers the cheap ones worth doing. Just remember that anything you uncover along the way belongs on your disclosure.</p>
+
+<p>Environmental hazards round out this section:</p>
+
+<ul>
+  <li><strong>Radon</strong> is common in Utah basements. If you've tested and gotten an elevated result, disclose it along with any mitigation system you installed.</li>
+  <li><strong>Lead paint</strong> applies to homes built before 1978. Most of Daybreak was built well after that, but older parts of South Jordan can still trigger it.</li>
+  <li><strong>Asbestos</strong> in older flooring, insulation, or popcorn ceilings.</li>
+  <li><strong>Meth contamination</strong> that you know about, which Utah law addresses directly.</li>
+</ul>
+
+<h2>🔑 HOA Documents, Title, and Rentals</h2>
+
+<p>Daybreak homes sit within the Daybreak Community Association, and many townhomes and condos also belong to a sub-association. Buyers need the CC&amp;Rs, budgets, meeting minutes, current fees, and any upcoming special assessments. Request these early. Associations charge a fee and take time to turn them around, and a late HOA packet can push your timeline. If you want a refresher on what each layer costs, here's our <a href="/daybreak-newsletter/daybreak-hoa-fees-2026">full breakdown of 2026 Daybreak association fees</a>, village by village.</p>
+
+<p>Title issues have to come out upfront too. That means easements, boundary disputes, and use restrictions. A shared driveway, a utility easement across the backyard, or a fence sitting a foot over the property line are all things a buyer will want to know before the title report surprises them.</p>
+
+<p>Finally, rental details. If the home has an active lease, a property management agreement, or future short-term rental bookings, those go in the disclosure. A buyer needs to know whether a tenant comes with the house. If you've been renting short-term, check your CC&amp;Rs before assuming it's allowed.</p>
+
+<h2>✅ When in Doubt, Disclose</h2>
+
+<p>Disclosure isn't only about avoiding liability. It also protects your Daybreak home values at the negotiating table. A repair you disclose with receipts tells buyers the home has been looked after. A problem that turns up in inspection after you stayed quiet tells them the opposite, and it can cost you the sale or lead to a claim after closing.</p>
+
+<p>A few habits that help:</p>
+
+<ul>
+  <li>Pull together receipts, warranties, and past inspection reports before you list.</li>
+  <li>Update your disclosure if something changes before closing, like a new leak or a fresh HOA assessment.</li>
+  <li>Ask your Daybreak Realtor about anything you're unsure of, and talk to a real estate attorney for legal questions.</li>
+</ul>
+
+<p><em>This post is general information, not legal advice.</em></p>
+
+<div class="cta-block">
+  <h3>Thinking About Selling in Daybreak or South Jordan?</h3>
+  <p>Find out what your home is worth before you list, and get a second set of eyes on your disclosure before it goes to a buyer. Tommy Wolf is here to help. Reach out directly, no pressure, just real answers from a neighbor who knows Daybreak inside and out.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({
