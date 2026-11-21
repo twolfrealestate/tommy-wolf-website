@@ -990,6 +990,65 @@ const bodies: Record<string, string> = {
   <p>Find out what your home is worth before you list, and get a second set of eyes on your disclosure before it goes to a buyer. Tommy Wolf is here to help. Reach out directly, no pressure, just real answers from a neighbor who knows Daybreak inside and out.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'bridge-loan-vs-heloc-daybreak-move-up': `<p>A lot of Daybreak families start in a townhome near SoDa Row or a starter home in one of the early villages. A few years later they want more space, a bigger yard, or a view of Oquirrh Lake. The problem is timing. You want the next home lined up before you sell, but most of your down payment is tied up in the home you're living in.</p>
+
+<p>Two financing tools are built for this: bridge loans and HELOCs. Both can get you into your next home before your current one sells. They work very differently, though, and the wrong choice can cost you thousands.</p>
+
+<h2>🌉 What a Bridge Loan Does</h2>
+
+<p>A bridge loan is a short-term loan that lets you buy now and sell later. You use it for the down payment and closing costs on the new home, then pay it off when your current home sells.</p>
+
+<p>The big advantage is how strong it makes your offer. A bridge loan lets you write an offer without a home sale contingency. Sellers see contingent offers as riskier because the deal depends on another sale closing. When a well-priced home in Daybreak draws more than one offer, a non-contingent offer can be the difference between getting the house and losing it. If you're buying a home in Daybreak in a village where the good listings move fast, that edge matters.</p>
+
+<p>The trade-offs are real:</p>
+
+<ul>
+  <li>Higher interest rates than a typical mortgage or HELOC</li>
+  <li>Higher fees, often including origination and closing costs</li>
+  <li>A short repayment window, usually 6 to 12 months</li>
+</ul>
+
+<p>That short window means you need a realistic plan to sell. If your current home takes longer to sell than expected, the pressure builds fast. This is where pricing carries the most weight. A home that starts too high tends to sit, which is why <a href="/daybreak-newsletter/overpricing-biggest-mistake-daybreak-sellers">overpricing is the costliest mistake Daybreak sellers make</a>, and it hurts even more when a bridge loan clock is running. Some lenders also want to see that you can carry both housing payments for a while, so qualifying can be stricter than people expect.</p>
+
+<h2>🔑 What a HELOC Does</h2>
+
+<p>A HELOC, or home equity line of credit, is a revolving line of credit backed by the equity in your current home. Instead of a lump sum, you get a credit limit and draw only what you need, when you need it.</p>
+
+<p>For move-up buyers, that usually means drawing enough for the down payment on the new home, then paying the balance off when the old home sells. You generally pay interest only on what you've drawn, and costs tend to run lower than a bridge loan. Many HELOCs carry variable rates, so ask your lender how the rate is set and how often it can change.</p>
+
+<p>The catch is timing. Most lenders won't open a HELOC on a home that's already listed for sale. If you're thinking about a HELOC, set it up months before you plan to list, while the home is still clearly your primary residence and not on the market. If you're still deciding when to list, <a href="/daybreak-newsletter/best-time-to-sell-house-utah-seasons">our season-by-season guide to selling in Utah</a> can help you work backward from your target date.</p>
+
+<h2>📊 Which One Fits Your Situation</h2>
+
+<p>The simple version: a bridge loan gives you a lump sum and speed. A HELOC gives you flexibility and more time to repay. They're different tools for different situations.</p>
+
+<p>A bridge loan usually makes more sense if:</p>
+
+<ul>
+  <li>You've found the home you want and need to move quickly</li>
+  <li>You're competing with other offers and can't afford a contingency</li>
+  <li>Your current home is priced and prepped to sell within a few months</li>
+</ul>
+
+<p>A HELOC usually makes more sense if:</p>
+
+<ul>
+  <li>You're planning a move six months or more out</li>
+  <li>You have solid equity and want to keep costs lower</li>
+  <li>You'd like a cushion without committing to a fixed payoff deadline</li>
+</ul>
+
+<p>Three things drive the decision: how much equity you have, how tight your timeline is, and how comfortable you are carrying two homes for a short stretch. This is general information, not lending advice. Rates, fees, and qualifying rules vary by lender, so talk with a mortgage professional before you commit to either.</p>
+
+<p>Whichever way you lean, start with your equity number. Before you compare loan products, you need a clear picture of what your current home is worth and how much equity you can use. Daybreak home values vary a lot by village and property type, so a fresh valuation beats a guess based on what a neighbor sold for two years ago. That number shapes everything else, from how much you can borrow to how aggressive your offer can be.</p>
+
+<p>If you're asking whether to sell my home in Daybreak first or buy first, the answer usually comes down to that equity figure and your timeline. I work with Daybreak and South Jordan move-up buyers every week. I can help you plan the sale and the purchase together, and connect you with local lenders who offer both bridge loans and HELOCs.</p>
+
+<div class="cta-block">
+  <h3>Ready to Plan Your Move-Up in Daybreak?</h3>
+  <p>Get a free home valuation and a timing plan built around your next Daybreak home. Whether you're leaning toward a bridge loan, a HELOC, or selling first, Tommy Wolf is here to help. Reach out directly, no pressure, just real answers from a neighbor who knows Daybreak inside and out.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({

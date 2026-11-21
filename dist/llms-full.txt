@@ -1,6 +1,6 @@
 # FULL SITE CONTENT
 # Move to Daybreak | Tommy Wolf, REALTOR®
-# Generated: 2026-11-14T16:17:41.614Z
+# Generated: 2026-11-21T18:50:01.945Z
 
 ---
 
@@ -906,6 +906,13 @@ Published: 2026-11-14
 Tags: seller-tips, neighborhood-news
 
 Selling in Daybreak or South Jordan? Here's what Utah sellers must disclose, from roof leaks and meth contamination to HOA documents and title easements.
+
+#### Bridge Loan vs HELOC: Move-Up Financing in Daybreak
+URL: https://movetodaybreak.com/daybreak-newsletter/bridge-loan-vs-heloc-daybreak-move-up
+Published: 2026-11-21
+Tags: buyer-tips, seller-tips
+
+Buying your next Daybreak home before selling? Compare bridge loans and HELOCs, including costs, timing, and which fits your move-up plan in South Jordan.
 
 ---
 
