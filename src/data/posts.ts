@@ -1049,6 +1049,51 @@ const bodies: Record<string, string> = {
   <p>Get a free home valuation and a timing plan built around your next Daybreak home. Whether you're leaning toward a bridge loan, a HELOC, or selling first, Tommy Wolf is here to help. Reach out directly, no pressure, just real answers from a neighbor who knows Daybreak inside and out.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'why-daybreak-homes-hold-their-value': `<p>Drive through most of the Salt Lake Valley and you'll see plenty of nice homes. Drive through Daybreak and you'll see people walking to Oquirrh Lake, kids biking to school, and neighbors grabbing dinner near the ballpark. That difference shows up in Daybreak home values.</p>
+
+<p>Homes in Daybreak, South Jordan tend to hold their value because buyers aren't only shopping for a house here. They're shopping for a way of living that's hard to find anywhere else in the valley. And that wasn't an accident. Daybreak was planned around it from the start.</p>
+
+<p>Here's what drives that demand, and what it means if you own a home here or you're thinking about buying.</p>
+
+<h2>🌿 Walkability and Amenities Create Lasting Demand</h2>
+
+<p>Buyers consistently pay more for neighborhoods where they can walk instead of drive. Daybreak was designed around that idea, with village centers, parks, and more than 50 miles of trails connecting the community.</p>
+
+<p>The Daybreak amenities are what really set it apart. Oquirrh Lake, community pools, sports courts, and parks are spread through every village, along with farmers markets and events that bring neighbors out all year. A newer subdivision can build similar square footage. It can't easily build a lake, a trail network, and two decades of community traditions.</p>
+
+<p>That's the key point for Daybreak resale value. When you sell a home here, the next buyer is paying for access to all of that, not just the bedrooms and the finishes.</p>
+
+<h2>🎓 Schools Keep Buyer Demand Steady</h2>
+
+<p>Strong schools create consistent demand, especially from growing families who plan to stay a while. Daybreak sits in the Jordan School District, and having schools inside the community means many families can walk or bike to class.</p>
+
+<p>Families with school-age kids are some of the most motivated buyers in any market. They're less likely to wait out a slow season when the school year is coming, and they tend to look for neighborhoods with a proven reputation. That steady pool of buyers helps support Daybreak home values even when the wider market cools. For a deeper look at ratings and feeder patterns, see <a href="/daybreak-newsletter/daybreak-schools-home-values">how Daybreak schools affect home values</a>.</p>
+
+<p>If you're buying with kids, check the current school boundaries for any specific home before you write an offer. Boundaries can shift as new schools open.</p>
+
+<h2>🚆 TRAX and Downtown Daybreak Point to Future Value</h2>
+
+<p>Communities with real transportation options tend to stay attractive as cities grow. Daybreak planned for that early. The TRAX Red Line serves the community with three stations, including the South Jordan Downtown station that opened in 2025 right across from the ballpark, giving residents a direct rail connection to downtown Salt Lake City.</p>
+
+<p>Downtown Daybreak is the other big piece. The first phase brought The Ballpark at America First Square, home of the Salt Lake Bees, plus a Megaplex theater, restaurants, and gathering spaces. More retail, offices, and housing are planned as the full downtown builds out over the coming years. We covered <a href="/daybreak-newsletter/downtown-daybreak-new-restaurants-businesses">what's open and what's coming to Downtown Daybreak</a> in an earlier post.</p>
+
+<p>When a community keeps improving, buyers see future upside. That's a big part of why people are still choosing Daybreak Utah homes over newer developments farther west and south.</p>
+
+<h2>🔑 What This Means If You're Buying or Selling in Daybreak</h2>
+
+<p>Resale value follows demand. Daybreak's mix of walkability, amenities, schools, transit, and new development keeps that demand coming year after year.</p>
+
+<p>If you're buying, think about which of those features matters most to you. A home near the lake, a TRAX station, or Downtown Daybreak will price differently than one tucked into a quieter corner of the Upper Villages, and each has its own resale story. Ask yourself whether you'd trade a bigger yard for a shorter walk to the lake or the train, because future buyers will be weighing that same trade-off.</p>
+
+<p>If you're selling, your listing should lead with lifestyle, not just square footage. Buyers want to know how far you are from the trails, the pool, the school, or the train. Those details are often what separate a quick sale from a home that sits.</p>
+
+<p>Either way, the starting point is knowing what your home is worth in today's South Jordan Utah real estate market, not what a national website estimates.</p>
+
+<div class="cta-block">
+  <h3>Curious What Your Daybreak Home Is Worth?</h3>
+  <p>I live in Daybreak and work with buyers and sellers here every week. If you want to know what your home could be worth today, I'll put together a free, no-pressure home valuation based on recent Daybreak sales. Reach out directly for real answers from a neighbor who knows Daybreak inside and out.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({
