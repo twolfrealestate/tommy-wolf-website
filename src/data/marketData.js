@@ -83,6 +83,13 @@ const marketData = {
       "totalSold": 26,
       "listToSaleRatio": 99.0
     }
+    {
+      "period": "Nov 2026",
+      "medianPrice": 630000,
+      "medianDOM": 44,
+      "totalSold": 23,
+      "listToSaleRatio": 98.2
+    }
   ],
   "Townhome": [
     {
@@ -164,6 +171,13 @@ const marketData = {
       "medianDOM": 36,
       "totalSold": 13,
       "listToSaleRatio": 98.6
+    }
+    {
+      "period": "Nov 2026",
+      "medianPrice": 510950,
+      "medianDOM": 32,
+      "totalSold": 10,
+      "listToSaleRatio": 98.4
     }
   ],
   "All": [
@@ -247,7 +261,14 @@ const marketData = {
       "totalSold": 39,
       "listToSaleRatio": 98.9
     }
+    {
+      "period": "Nov 2026",
+      "medianPrice": 620000,
+      "medianDOM": 34,
+      "totalSold": 33,
+      "listToSaleRatio": 98.2
+    }
   ]
 }
-export const lastUpdated = 'Oct 2026';
+export const lastUpdated = 'Nov 2026';
 export default marketData
