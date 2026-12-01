@@ -82,7 +82,7 @@ const marketData = {
       "medianDOM": 40,
       "totalSold": 26,
       "listToSaleRatio": 99.0
-    }
+    },
     {
       "period": "Nov 2026",
       "medianPrice": 630000,
@@ -171,7 +171,7 @@ const marketData = {
       "medianDOM": 36,
       "totalSold": 13,
       "listToSaleRatio": 98.6
-    }
+    },
     {
       "period": "Nov 2026",
       "medianPrice": 510950,
@@ -260,7 +260,7 @@ const marketData = {
       "medianDOM": 36,
       "totalSold": 39,
       "listToSaleRatio": 98.9
-    }
+    },
     {
       "period": "Nov 2026",
       "medianPrice": 620000,
