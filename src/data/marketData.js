@@ -86,6 +86,7 @@ const marketData = {
     {
       "period": "Nov 2026",
       "medianPrice": 630000,
+      "pricePerSqFt": 204.30
       "medianDOM": 44,
       "totalSold": 23,
       "listToSaleRatio": 98.2
@@ -175,6 +176,7 @@ const marketData = {
     {
       "period": "Nov 2026",
       "medianPrice": 510950,
+      "pricePerSqFt": 245.13
       "medianDOM": 32,
       "totalSold": 10,
       "listToSaleRatio": 98.4
@@ -264,6 +266,7 @@ const marketData = {
     {
       "period": "Nov 2026",
       "medianPrice": 620000,
+      "pricePerSqFt": 220.08
       "medianDOM": 34,
       "totalSold": 33,
       "listToSaleRatio": 98.2
