@@ -1,6 +1,6 @@
 # FULL SITE CONTENT
 # Move to Daybreak | Tommy Wolf, REALTOR®
-# Generated: 2026-11-28T21:06:06.916Z
+# Generated: 2026-12-05T16:50:59.687Z
 
 ---
 
@@ -920,6 +920,13 @@ Published: 2026-11-28
 Tags: daybreak-lifestyle, seller-tips, buyer-tips
 
 Walkability, amenities, schools, TRAX access, and Downtown Daybreak growth. Here is why Daybreak homes in South Jordan, Utah keep buyers coming back for years.
+
+#### Daybreak Housing Market Report: November 2026 Sales
+URL: https://movetodaybreak.com/daybreak-newsletter/daybreak-housing-market-report-november-2026
+Published: 2026-12-05
+Tags: market-update, market-pulse, seller-tips, buyer-tips
+
+November 2026 Daybreak home sales: 23 single family homes sold at a $630K median and 10 townhomes and condos at $511K. See prices, days on market, and more.
 
 ---
 

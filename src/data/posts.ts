@@ -1094,6 +1094,50 @@ const bodies: Record<string, string> = {
   <p>I live in Daybreak and work with buyers and sellers here every week. If you want to know what your home could be worth today, I'll put together a free, no-pressure home valuation based on recent Daybreak sales. Reach out directly for real answers from a neighbor who knows Daybreak inside and out.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'daybreak-housing-market-report-november-2026': `<p>November usually slows things down along the Wasatch Front, but Daybreak still had 33 homes close last month. From new 55+ homes in Springhouse Village to lakeside ramblers off Oquirrh Lake, the November numbers show where the Daybreak housing market stands heading into winter.</p>
+
+<p>All figures below come from closed MLS sales in Daybreak subdivisions between November 1 and November 30, 2026. Surrounding South Jordan neighborhoods are not included, so these numbers will differ from broader South Jordan Utah home sales reports that cover the whole 84009 ZIP code.</p>
+
+<h2>🏡 Single Family Homes: $630K Median Price</h2>
+
+<p>23 single family homes sold in Daybreak in November, for a median sale price of $630,000 and an average of $665,759. That's up from October's $619,995 median, on slightly fewer sales (23 compared to 26). You can see last month's full breakdown in <a href="/daybreak-newsletter/daybreak-home-sales-october-2026">our October Daybreak sales report</a>.</p>
+
+<p>The range was wide. On the low end, a new two-bedroom home in Springhouse Village, Daybreak's 55+ community, closed just under $460,000. On the high end, a single-level rambler near the shores of Oquirrh Lake sold for $1.03 million.</p>
+
+<p>Sellers got 98.1% of their final list price on average, and 7 of the 23 homes sold at or above list. The median single family home took 44 days to sell. Homes that came on the market at the right price went quickly. Several sold in under a week.</p>
+
+<p>In October, single family sellers averaged 99.0% of final list price and the median home sold in 40 days. So November buyers took a little more time and negotiated a little harder, which is typical as the holidays get closer.</p>
+
+<p>New construction was 6 of the 23 sales. Most came from Springhouse Village and new Ivory Homes builds in the Watermark area on the south end of the community.</p>
+
+<h2>🏘️ Townhomes and Condos: $511K Median Price</h2>
+
+<p>Daybreak's attached homes (townhomes, condos, and twin homes) had 10 sales in November at a median price of $510,950.</p>
+
+<p>Prices ran from $350,000 for a two-bedroom townhome on Daybreak's north side, near the Daybreak Parkway TRAX station, to $705,000 for a four-story Downtown Daybreak townhome with a private roof deck. Townhomes near SoDa Row and Oquirrh Lake also sold in the mid-$400Ks.</p>
+
+<p>Sale-to-list averaged 98.4%, and half of these homes sold at or above their final list price. The median time on market was 32 days, faster than single family homes this month.</p>
+
+<p>The attached median jumped from $421,000 in October, but don't read that as a $90,000 price gain in one month. With only 10 sales, a couple of higher-end Downtown Daybreak townhomes can pull the median up quickly. The mix of what sold likely changed more than prices did.</p>
+
+<p>For buyers who want Daybreak's amenities (the pools, trails, lake, and the new Watercourse) at a lower price than a detached home, Daybreak townhomes for sale are still a big part of the market here.</p>
+
+<h2>📊 What November Means for Buyers and Sellers</h2>
+
+<p>Zooming out, Daybreak home prices in November 2026 stayed in the same band they've held all fall. The single family median has landed between roughly $620,000 and $665,000 every month since August. What changes month to month is how long homes sit and how much room buyers have to negotiate.</p>
+
+<p><strong>For sellers:</strong> Pricing is what decides how fast a home sells. Homes priced close to market value sold near asking and quickly. Homes that started too high often needed one or more price cuts before going under contract. Several sold for well below their original asking price. If you're thinking about selling a home in Daybreak this winter, an accurate price from day one will save you time. Look at what sold in your own village, not just the Daybreak-wide median, before you pick a list price. Our <a href="/daybreak-newsletter/best-time-to-sell-house-utah-seasons">season-by-season guide to selling in Utah</a> covers why winter buyers tend to be serious ones.</p>
+
+<p><strong>For buyers:</strong> With sale-to-list ratios just under 100%, there's some room to negotiate, especially on homes that have been on the market for a while. Winter often brings less competition, and new construction in Springhouse and the south end of Daybreak gives buyers more to choose from. If a home in the village you want has sat past the 44-day median, that's usually your best opening to ask for a lower price or seller-paid closing costs.</p>
+
+<div class="cta-block">
+  <h3>Thinking About Buying or Selling in Daybreak?</h3>
+  <p>I live in Daybreak and track these numbers every month. Whether you want to know what your home is worth or which Daybreak village fits your lifestyle, I'm happy to help.</p>
+  <p>Tommy Wolf | REALTOR®, eXp Realty<br>
+  <a href="tel:8015800647">801-580-0647</a> | <a href="mailto:tommy@lawsonteam.com">tommy@lawsonteam.com</a></p>
+  <p>See more Daybreak market updates and homes for sale at <a href="https://movetodaybreak.com">movetodaybreak.com</a>.</p>
+  <a href="mailto:tommy@lawsonteam.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({
