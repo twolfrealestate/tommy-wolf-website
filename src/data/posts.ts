@@ -1138,6 +1138,51 @@ const bodies: Record<string, string> = {
   <p>See more Daybreak market updates and homes for sale at <a href="https://movetodaybreak.com">movetodaybreak.com</a>.</p>
   <a href="mailto:tommy@lawsonteam.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'home-staging-on-a-budget-daybreak': `<p>Most sellers think staging means a trip to HomeGoods. In reality, the biggest improvement in how a home shows usually comes from what leaves the house, not what comes in.</p>
+
+<p>I see it constantly in Daybreak. A townhome near SoDa Row or a single-family home a few blocks from Oquirrh Lake has great bones, great light, and a view of the Oquirrh Mountains. But buyers walk in and see a sectional pushed against the window, a counter covered in small appliances, and a hallway lined with family photos. The house hasn't changed. The perception has.</p>
+
+<p>Here's how to stage on a budget when you sell your home in Daybreak, starting with the right things to remove.</p>
+
+<h2>🛋️ Clear Walkways, Windows, and Features</h2>
+
+<p>Start with furniture. Anything that blocks a path, a window, or a feature the home is known for needs to go or move.</p>
+
+<p>Buyers should be able to walk through every room without turning sideways. If you have a fireplace, a built-in, or a window facing the lake or mountains, nothing should sit in front of it. An extra accent chair or oversized ottoman might work for daily life, but in a listing photo it makes the room look cramped.</p>
+
+<p>If you're unsure, take a photo of the room from the doorway. Photos make clutter obvious in a way your eyes won't.</p>
+
+<p>Apply the same rule outside. Many Daybreak homes have garages off the alley, so the front porch is the first thing buyers see from the sidewalk. Clear off bikes, scooters, faded planters, and extra seating so the entry looks open and cared for. In winter, keep the walkway and steps shoveled and the porch light on for late-afternoon showings. Buyers form an opinion before they reach the door, and a clean, uncluttered porch sets the tone for every room behind it.</p>
+
+<h2>📦 Pack Personal Collections and Everyday Clutter</h2>
+
+<p>Next, go after the personal and the practical.</p>
+
+<p>Large collections, trophies, sports memorabilia, and gallery walls of family photos are meaningful to you, but they keep buyers thinking about your life instead of theirs. You're moving anyway. Pack them now.</p>
+
+<p>In kitchens and bathrooms, remove most of what lives on counters: toasters, coffee stations, knife blocks, toiletries, mail, and paperwork. Clear counters read as more square footage, and kitchens and primary baths are where buyers look hardest. Leave one or two items out, like a bowl of fruit or a single plant, and pack the rest in a labeled bin you can grab each morning.</p>
+
+<h2>🖼️ Simplify Walls and Closets</h2>
+
+<p>Walls and storage are the two areas sellers forget.</p>
+
+<p>Take down oversized artwork and thin out crowded wall décor. Busy walls make rooms feel smaller than they are. If you're listing in December, keep holiday decorations light during showings and photos. A wreath on the door is fine. A fully decorated great room makes it hard to judge the space, and listing photos with a tree in them look dated by February. Winter buyers tend to be serious ones, which is part of why the <a href="/daybreak-newsletter/best-time-to-sell-house-utah-seasons">season-by-season selling picture</a> isn't as simple as waiting for spring.</p>
+
+<p>Then tackle closets. Buyers open every door, and storage is a real selling point, especially for Daybreak townhomes for sale and smaller-lot homes. Pack off-season clothes and remove enough items that each closet looks roomy. A half-empty closet tells buyers there's space to spare. A packed one tells them the house is too small. Garages and basements count too, so this is a good time to move summer gear and paddleboards to a storage unit or a friend's garage.</p>
+
+<h2>🏡 Add Back Only What Gives a Room Purpose</h2>
+
+<p>Once the excess is gone, you'll likely find you need less than you thought.</p>
+
+<p>Add back only the pieces that give each room a clear purpose. A dining table with a simple centerpiece. A reading chair and lamp by a window. A bed with fresh, neutral linens. If a room is ambiguous, like a bonus room or loft, set it up for one obvious use, such as an office or play area, so buyers don't have to guess.</p>
+
+<p>That's the whole philosophy. Good staging isn't about filling a home. It's about helping buyers see the space, and themselves in it. And while staging handles how the home looks, a few <a href="/daybreak-newsletter/daybreak-pre-listing-fixes-under-500">inexpensive pre-listing fixes</a> can handle how it performs, especially in the older villages.</p>
+
+<div class="cta-block">
+  <h3>Ready to Sell in Daybreak or South Jordan?</h3>
+  <p>Before you start packing, it helps to know what your home is worth in the current Daybreak housing market. That number shapes everything from your list price to how much prep is worth doing. Reach out and I'll put together a custom valuation for your home, plus a room-by-room list of what to remove before photos.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({
