@@ -1183,6 +1183,45 @@ const bodies: Record<string, string> = {
   <p>Before you start packing, it helps to know what your home is worth in the current Daybreak housing market. That number shapes everything from your list price to how much prep is worth doing. Reach out and I'll put together a custom valuation for your home, plus a room-by-room list of what to remove before photos.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'red-flags-hiring-listing-agent-south-jordan': `<p>Most homeowners in Daybreak spend more time picking paint colors than picking the agent who will sell their home. They interview one or two people, go with whoever sounds the most confident, and only find out what they signed up for once the listing is live and the showings aren't coming.</p>
+
+<p>Hiring a listing agent is one of the biggest decisions you'll make as a seller. The agent you hire shapes your list price, your marketing, how fast you sell, and how much leverage you have when offers come in. If you're selling a home in South Jordan, here are seven red flags to watch for before you sign anything.</p>
+
+<h2>🏷️ Red Flags in the Pitch: Marketing and Pricing</h2>
+
+<p><strong>1. They can't explain their marketing plan.</strong> Ask any agent how they'll market your home. If the answer is "we'll put it on the MLS and post it on social media," that's not a plan. Every listing gets MLS exposure. You want specifics: photography and video, who the likely buyers are, where those buyers are searching, and how the agent will reach them. A townhome near SoDa Row draws a different buyer than a single-family home near Oquirrh Lake, and the marketing should reflect that.</p>
+
+<p><strong>2. They promise an unrealistically high list price.</strong> Some agents will quote whatever number gets you to sign. It feels great at first. Then the home sits, the price drops, and buyers start to wonder what's wrong with it. A listing that has gone stale loses leverage in negotiations, which is why <a href="/daybreak-newsletter/overpricing-biggest-mistake-daybreak-sellers">overpricing is the most common mistake Daybreak sellers make</a>. An honest agent will show you how they got to their number, even if it isn't the highest one you hear.</p>
+
+<h2>📊 Red Flags in How They Work: Communication and Data</h2>
+
+<p><strong>3. They avoid talking about communication.</strong> Ask directly: how often will I hear from you, and how? Text, phone, or email? Will I get feedback after every showing? If the answer is vague now, it won't get clearer once your home is under contract and you're waiting on an inspection response.</p>
+
+<p><strong>4. They have no data to back up their claims.</strong> Any agent can say they sell homes fast and for top dollar. Ask for proof. Good questions to ask a realtor include:</p>
+
+<ul>
+  <li>What is your average days on market compared to the area?</li>
+  <li>What is your list-to-sale price ratio?</li>
+  <li>Which homes have you sold recently in Daybreak or South Jordan?</li>
+</ul>
+
+<p>A strong agent will have these numbers ready and won't mind you asking. For a longer list to bring to your interviews, see <a href="/daybreak-newsletter/7-questions-daybreak-listing-agent">the seven questions to ask a Daybreak listing agent before you sign</a>.</p>
+
+<h2>🤝 Red Flags in the Relationship: Pressure and Follow-Through</h2>
+
+<p><strong>5. Everything sounds generic.</strong> If the plan for your home sounds exactly like the plan for every other home, that's a problem. Daybreak alone has a wide mix of home types, lot sizes, and price points across its villages. Your strategy should account for your floor plan, your timing, your competition, and what buyers in your price range care about.</p>
+
+<p><strong>6. They pressure you to sign immediately.</strong> "We need to get this signed today" is a warning sign. A good agent wants you to understand the agreement, compare your options, and feel confident in your choice. Urgency on their part usually helps them, not you.</p>
+
+<p><strong>7. They disappear after you sign.</strong> Some agents are attentive right up until the listing agreement is signed, then become hard to reach. The relationship shouldn't end at signing, or even at closing. Your agent should stay a resource for questions about your next move, your home's value, and your long-term real estate goals.</p>
+
+<p>The fix for all seven is the same: interview at least two or three agents. Bring the same questions to each one, ask for their numbers, and pay attention to how specific their answers are. The right agent will make the process feel clear instead of rushed.</p>
+
+<div class="cta-block">
+  <h3>Find Out What Your Home Is Worth</h3>
+  <p>If you're thinking about selling in Daybreak or anywhere in South Jordan, I'm happy to show you exactly how I'd price and market your home, using real data from your neighborhood. Ask for a free, no-pressure home valuation and get real answers from a neighbor who knows Daybreak inside and out.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({
