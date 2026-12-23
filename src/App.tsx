@@ -11,6 +11,7 @@ import DaybreakNewsletterPost from './pages/DaybreakNewsletterPost'
 import DaybreakMarketPulse from './pages/DaybreakMarketPulse'
 import About from './pages/About'
 import DaybreakFaq from './pages/DaybreakFaq'
+import DaybreakHoaFees from './pages/DaybreakHoaFees'
 import Contact from './pages/Contact'
 import Reviews from './pages/Reviews'
 
@@ -92,6 +93,7 @@ export default function App() {
             <Route path="/daybreak-market-pulse" element={<DaybreakMarketPulse />} />
             <Route path="/about" element={<About />} />
             <Route path="/daybreak-faq" element={<DaybreakFaq />} />
+            <Route path="/daybreak-hoa-fees" element={<DaybreakHoaFees />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/reviews" element={<Reviews />} />
 

@@ -21,6 +21,7 @@ import { fileURLToPath } from 'url'
 import neighborhoods from '../src/data/neighborhoods.ts'
 import features from '../src/data/features.ts'
 import daybreakFaq from '../src/data/daybreakFaq.ts'
+import hoaGuides from '../src/data/hoaGuides.ts'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(__dirname, '..')
@@ -166,6 +167,14 @@ const STANDALONE_PAGES: StandalonePage[] = [
     description:
       "Answers to common questions about Daybreak, Utah's largest master-planned community: HOA structure, assessments and fees, amenities, community rules, schools, and transit. Also answers general home buying questions: whether now is a bad time to buy, how much to put down, buying with student loans, how to tell if a house is overpriced, credit scores, hidden costs, and where first-time buyers should start.",
     priority: '0.8',
+    changefreq: 'monthly',
+    section: 'main',
+  },
+  {
+    path: '/daybreak-hoa-fees',
+    title: `${hoaGuides[0].year} Daybreak HOA Fees and Amenities by Neighborhood`,
+    description: hoaGuides[0].metaDescription,
+    priority: '0.9',
     changefreq: 'monthly',
     section: 'main',
   },

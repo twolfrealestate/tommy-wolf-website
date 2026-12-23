@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: 'What are HOA fees in Daybreak and what do they cover?',
-    a: 'Most Daybreak homeowners pay the DCA Master Association quarterly assessment of $433.50 (2026 rate, ~$144.50/month), which includes Quantum Fiber internet (500 Mbps), five community pools, the Community Center and gym, Oquirrh Lake access, the Watercourse, watercraft rentals, 50+ miles of trails, and dozens of parks. If you live in a townhome or condo, a sub-association fee applies on top of this — ranging from ~$213/month (South Station Townhomes) to over $400/month (Garden Park Condos). Knowing the full fee picture before you make an offer is something I make a priority.',
+    a: 'Most Daybreak homeowners pay the DCA Master Association quarterly assessment of $444 (2027 rate, $148/month), which includes Quantum Fiber internet (500 Mbps), five community pools, the Community Center and gym, Oquirrh Lake access, the Watercourse, watercraft rentals, 50+ miles of trails, and dozens of parks. If you live in a townhome or condo, an added fee usually applies on top of this, ranging from $150/month (Lexington Townhomes) to $457/month (Garden Park Condos) on the published 2027 rates. Knowing the full fee picture before you make an offer is something I make a priority.',
   },
   {
     q: 'What makes each Daybreak neighborhood different?',

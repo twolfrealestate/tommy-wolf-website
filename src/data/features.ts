@@ -108,7 +108,7 @@ const features: FeatureConfig[] = [
       "Pool access requires an active amenity card, obtained from the Daybreak Community Center. All guests must purchase a temporary amenity pass to access pools and other facilities. Swim programs including swim lessons, Splashball water aerobics, and Tsunami Fitness are available for an additional fee and are scheduled through the DCA.",
       "In addition to the community pools, Garden Park and SpringHouse Village both have their own private pools for their respective residents — an additional benefit for 55+ community buyers.",
     ],
-    buyersCard: "Five included pools is a rare amenity in any residential community. For buyers with families, or buyers who treat pool access as an important lifestyle factor, Daybreak's pool network is a significant part of the value calculation for that $433.50/quarter assessment.",
+    buyersCard: "Five included pools is a rare amenity in any residential community. For buyers with families, or buyers who treat pool access as an important lifestyle factor, Daybreak's pool network is a significant part of the value calculation for that $444/quarter assessment.",
     sellersCard: "The pool network is consistently cited by buyers as a top reason for choosing Daybreak. I make sure this is prominent in every listing's amenity narrative.",
     quickFacts: [
       { icon: '🏊', label: '5 community pools + splash pad' },

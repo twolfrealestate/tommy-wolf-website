@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import FadeSection from '../components/FadeSection'
 import { usePageMeta } from '../hooks/usePageMeta'
 import sections, { type FaqItem } from '../data/daybreakFaq'
+import hoaGuides from '../data/hoaGuides'
 
 function AccordionItem({ q, a }: FaqItem) {
   const [open, setOpen] = useState(false)
@@ -108,6 +109,17 @@ export default function DaybreakFaq() {
       </FadeSection>
       <div className="gold-rule-full" />
 
+      {/* HOA GUIDE LINK */}
+      <section className="hoa-faq-banner">
+        <div className="content-wrap">
+          <div>
+            <h2>{hoaGuides[0].year} Daybreak HOA fees by neighborhood</h2>
+            <p>Monthly costs, amenities and what changed for every village.</p>
+          </div>
+          <Link to="/daybreak-hoa-fees" className="btn-gold">See HOA fees</Link>
+        </div>
+      </section>
+
       {/* INTRO */}
       <FadeSection className="section section--light">
         <div className="content-wrap" style={{ maxWidth: '720px', margin: '0 auto' }}>
@@ -121,7 +133,7 @@ export default function DaybreakFaq() {
               marginBottom: '48px',
             }}
           >
-            Whether you're a new resident, prospective buyer, or current homeowner, this page covers the most common questions about Daybreak's HOA structure, assessments, amenities, community rules, and schools, plus general home buying questions about down payments, credit scores, costs, and timing. Daybreak answers are sourced from the Daybreak Community Association Resident Guide and the 2026 Quarterly Assessment Rate Sheet. Market figures come from my Daybreak Market Pulse data and Freddie Mac. Loan figures are general guidelines, so confirm what applies to you with a lender.
+            Whether you're a new resident, prospective buyer, or current homeowner, this page covers the most common questions about Daybreak's HOA structure, assessments, amenities, community rules, and schools, plus general home buying questions about down payments, credit scores, costs, and timing. Daybreak answers are sourced from the Daybreak Community Association Resident Guide and the 2027 Quarterly Assessment Rate Sheet. Market figures come from my Daybreak Market Pulse data and Freddie Mac. Loan figures are general guidelines, so confirm what applies to you with a lender.
           </p>
 
           {sections.map(section => (

@@ -245,7 +245,7 @@ export default function DaybreakArea() {
           </h3>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px', marginBottom: '20px' }}>
             {[
-              { label: 'Master Assessment (2026)', value: '$433.50/quarter — includes Quantum Fiber internet' },
+              { label: 'Master Assessment (2027)', value: '$444/quarter — includes Quantum Fiber internet' },
               { label: 'Owner-Occupancy Requirement', value: 'Must owner-occupy 12 months before renting long-term' },
               { label: 'No Short-Term Rentals', value: 'Airbnb, VRBO, and similar platforms strictly prohibited' },
               { label: 'No-Resale Rule', value: 'Cannot resell within 12 months of purchase — $25,000 penalty' },

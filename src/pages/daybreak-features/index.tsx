@@ -62,7 +62,7 @@ export default function DaybreakFeaturesIndex() {
             className="fade-up"
             style={{ fontFamily: 'var(--font-sans)', fontSize: '16px', color: 'var(--color-text-mid)', lineHeight: 1.9 }}
           >
-            Daybreak's Master Association assessment of $433.50/quarter ($144.50/month) covers access to some of the most impressive residential amenities in the entire state of Utah. Understanding what's included — and what it's worth — is critical context for every buyer evaluating Daybreak and every seller positioning their home. Here's a closer look at each feature.
+            Daybreak's Master Association assessment of $444/quarter ($148/month) covers access to some of the most impressive residential amenities in the entire state of Utah. Understanding what's included — and what it's worth — is critical context for every buyer evaluating Daybreak and every seller positioning their home. Here's a closer look at each feature.
           </p>
         </div>
       </FadeSection>
@@ -136,7 +136,7 @@ export default function DaybreakFeaturesIndex() {
             className="fade-up"
             style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(26px,3vw,40px)', color: '#fff', marginBottom: '20px' }}
           >
-            $433.50/Quarter. $144.50/Month.
+            $444/Quarter. $148/Month.
           </h2>
           <p
             className="fade-up"

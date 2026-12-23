@@ -28,7 +28,7 @@ const daybreakFaq: FaqSection[] = [
     items: [
       {
         q: 'How much are Daybreak HOA fees?',
-        a: "As of 2026, the DCA Master Association quarterly assessment is $433.50 for most homeowners (~$144.50/month), which includes Quantum Fiber internet. Homes in Founder's Village Phase 1 pay $334.50/quarter (internet not included). Townhome and condo residents also pay sub-association fees ranging from ~$213–$450+/month on top of this.",
+        a: "Starting January 1, 2027, the DCA Master Association quarterly assessment is $444 for most homeowners ($148/month), which includes Quantum Fiber internet. Homes in Founder's Village Phase 1 pay $345/quarter (internet not included). Most townhome and condo residents also pay an added fee on top of this, from $150 to $457/month on the published 2027 rates.",
       },
       {
         q: 'When are dues due?',
@@ -140,7 +140,7 @@ const daybreakFaq: FaqSection[] = [
       },
       {
         q: 'What are the hidden costs of buying a house?',
-        a: "The biggest cost beyond the down payment is closing costs, which typically run 2% to 4% of the loan amount. Also plan for a home inspection (about $400 to $600), an appraisal (about $500 to $700), prepaid property taxes and homeowner's insurance, and moving costs. Earnest money, usually 1% to 2% of the price, is due with your offer and is credited back to you at closing. After closing, budget for HOA dues, utilities, and about 1% of the home's value per year for maintenance. In Daybreak, the master HOA assessment is $433.50 per quarter in 2026, and townhomes and condos add a sub-association fee of roughly $213 to $450 or more per month.",
+        a: "The biggest cost beyond the down payment is closing costs, which typically run 2% to 4% of the loan amount. Also plan for a home inspection (about $400 to $600), an appraisal (about $500 to $700), prepaid property taxes and homeowner's insurance, and moving costs. Earnest money, usually 1% to 2% of the price, is due with your offer and is credited back to you at closing. After closing, budget for HOA dues, utilities, and about 1% of the home's value per year for maintenance. In Daybreak, the master HOA assessment is $444 per quarter in 2027, and most townhomes and condos add a fee of $150 to $457 per month.",
       },
       {
         q: 'First time home buyer, where do I start?',
