@@ -1222,6 +1222,97 @@ const bodies: Record<string, string> = {
   <p>If you're thinking about selling in Daybreak or anywhere in South Jordan, I'm happy to show you exactly how I'd price and market your home, using real data from your neighborhood. Ask for a free, no-pressure home valuation and get real answers from a neighbor who knows Daybreak inside and out.</p>
   <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
 </div>`,
+  'downsizing-daybreak-garden-park-seller-plan': `<p>Most Garden Park homeowners in Daybreak don't wake up one morning and decide to sell. It builds slowly. The stairs feel steeper, the yard takes more of your Saturday, or the grandkids moved to St. George and you'd like to be closer. If you've started thinking about downsizing in Daybreak, the best thing you can do is start planning before you're in a hurry.</p>
+
+<p>Here's the six-step checklist I walk through with Garden Park sellers.</p>
+
+<h2>🧭 Steps 1 and 2: Get Clear on Your Goals and Your Buyer</h2>
+
+<h3>Step 1: Start With Your Why</h3>
+
+<p>Before you think about price or timing, get clear on why you want to move. Write it down. The common reasons I hear in Garden Park:</p>
+
+<ul>
+  <li>Less home and yard maintenance</li>
+  <li>More freedom to travel</li>
+  <li>Single-level living</li>
+  <li>Lower monthly costs</li>
+</ul>
+
+<p>Your why shapes every decision that follows. Someone moving for travel freedom might want a lock-and-leave townhome. Someone moving to cut costs might put the most weight on what's left after the sale. When you know your priorities, the rest of the process gets much easier to sort out.</p>
+
+<h3>Step 2: Know What Garden Park Buyers Value</h3>
+
+<p>Buyers shopping in a 55+ community in South Jordan, Utah are looking for specific things, and they notice them fast.</p>
+
+<p><strong>Curb appeal.</strong> Garden Park's porches, walkways, and landscaping are a big part of why people want to live there. Fresh mulch, trimmed shrubs, and a clean front porch go a long way.</p>
+
+<p><strong>Light-filled spaces.</strong> Open the blinds, swap in brighter bulbs, and clear the window sills. Rooms that feel bright photograph better and show better.</p>
+
+<p><strong>Main-floor comfort.</strong> If your home has a main-floor primary suite, make sure it's staged to stand out. Many Garden Park buyers are moving here for exactly that.</p>
+
+<h2>📦 Steps 3 and 4: Prep the Home and Know Your Numbers</h2>
+
+<h3>Step 3: Declutter by Category, Not by Room</h3>
+
+<p>Going room by room usually stalls out in the first closet. Sort by category instead, and give every item one of five labels:</p>
+
+<ul>
+  <li><strong>Keep</strong> what you love and actually use.</li>
+  <li><strong>Donate</strong> what someone else could enjoy.</li>
+  <li><strong>Sell</strong> items worth turning into cash.</li>
+  <li><strong>Gift</strong> heirlooms to family now, while you can tell the story behind them.</li>
+  <li><strong>Store</strong> what you're not ready to decide on yet.</li>
+</ul>
+
+<p>Do a little each week. Starting six months out feels very different from starting six weeks out, and a decluttered home also shows better when it hits the market.</p>
+
+<h3>Step 4: Review Your Equity Before You Shop</h3>
+
+<p>Many Garden Park owners have built real equity, but the actual number depends on your home, your loan balance, and current Daybreak housing market conditions. Before you tour a single condo, find out:</p>
+
+<ul>
+  <li>What your home would likely sell for today</li>
+  <li>What you'd net after closing costs and your remaining mortgage</li>
+  <li>What you can comfortably afford in your next home</li>
+  <li>How that next purchase fits the lifestyle you want</li>
+</ul>
+
+<p>Knowing your numbers keeps you from falling for a home that doesn't fit your budget, and it puts you in a stronger position when you're ready to make an offer.</p>
+
+<h2>🔑 Steps 5 and 6: Plan Ahead and Choose the Right Help</h2>
+
+<h3>Step 5: Plan for the Next 10 to 20 Years</h3>
+
+<p>The right next home isn't just smaller. It should fit the life you want for the next decade or two. Think about:</p>
+
+<ul>
+  <li><strong>Access:</strong> Easy movement inside the home, and how close you are to healthcare</li>
+  <li><strong>Guests:</strong> Room for family and friends when they visit</li>
+  <li><strong>Hobbies:</strong> Space for the garden, the workshop, or the art studio</li>
+  <li><strong>Family:</strong> How close you'll be to the people who matter most</li>
+</ul>
+
+<p>Some Garden Park sellers move within Daybreak. Others head closer to kids in other parts of the Salt Lake Valley or out of state. There's no wrong answer, as long as the move is based on where life is going rather than just where it's been. If you're still weighing the options, <a href="/daybreak-newsletter/downsizing-in-daybreak-south-jordan">our broader guide to planning a downsize in Daybreak</a> walks through the full range, from a smaller home to senior living.</p>
+
+<h3>Step 6: Work With an Agent Who Knows Garden Park</h3>
+
+<p>Selling in a 55+ village works differently than selling a typical Daybreak family home. The buyer pool is different, the features that sell are different, and pricing has to reflect both. Look for a Daybreak Realtor who brings:</p>
+
+<ul>
+  <li><strong>Local expertise</strong> on Garden Park sales and what buyers want</li>
+  <li><strong>Strategic marketing</strong> that reaches qualified buyers</li>
+  <li><strong>Strong negotiation</strong> to protect your bottom line</li>
+  <li><strong>A smooth process</strong> from prep to closing day</li>
+</ul>
+
+<p>If you're coordinating a sale and a purchase at the same time, that experience matters even more. It also helps to understand your <a href="/daybreak-newsletter/bridge-loan-vs-heloc-daybreak-move-up">financing options for buying before you sell</a> early in the process.</p>
+
+<div class="cta-block">
+  <h3>Ready to Start Your Garden Park Plan?</h3>
+  <p>Whether you're selling next season or just starting to think it over, Tommy Wolf can walk you through what your Garden Park home is worth today and what your next move could look like. No pressure, just numbers and a plan from a neighbor who knows Daybreak inside and out.</p>
+  <a href="mailto:twolfrealestate@gmail.com" class="cta-button">Email Tommy</a>
+</div>`,
 }
 
 const posts: Post[] = postsMeta.map(meta => ({

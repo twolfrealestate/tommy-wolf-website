@@ -6,7 +6,7 @@ import posts from '../data/posts'
 import { usePageMeta } from '../hooks/usePageMeta'
 
 function formatDate(iso: string) {
-  return new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+  return new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
 }
 
 export default function DaybreakNewsletterPost() {
